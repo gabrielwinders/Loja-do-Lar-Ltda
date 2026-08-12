@@ -1,0 +1,34 @@
+SEO — O QUE FOI FEITO E O QUE VOCÊ PRECISA AJUSTAR
+==================================================
+
+O QUE JÁ ESTÁ NO SITE
+- Título e descrição otimizados para busca ("loja de móveis em Diamantina").
+- Dados estruturados de negócio local (Schema.org FurnitureStore): endereço,
+  telefone, horário, formas de pagamento, área de entrega, nota 4,8 e nº de
+  avaliações. É isso que faz o Google mostrar a loja com estrelas e "aberto agora".
+- Open Graph e Twitter Card: quando o link for compartilhado (WhatsApp, Instagram,
+  Facebook), aparece a logo, o título e a descrição bonitos.
+- Tags de geolocalização (Diamantina/MG).
+- Arquivos robots.txt e sitemap.xml (ajudam o Google a indexar).
+
+>>> IMPORTANTE: TROQUE O DOMÍNIO DE EXEMPLO <<<
+Usei um domínio de exemplo: https://www.lojadolardiamantina.com.br
+Quando você tiver o domínio DEFINITIVO, troque TODAS as ocorrências dele por:
+  - index.html   (nas tags canonical, og:url, og:image, twitter:image e no bloco
+                  <script type="application/ld+json">)
+  - robots.txt
+  - sitemap.xml
+Dica: abra cada arquivo e use "Localizar e substituir" trocando
+      lojadolardiamantina.com.br  pelo seu domínio real.
+
+CONFIRA TAMBÉM
+- Coordenadas do mapa (geo.position / GeoCoordinates no index.html): coloquei uma
+  aproximação do Centro de Diamantina. Para exatidão, no Google Maps clique com o
+  botão direito sobre a loja > o primeiro item mostra latitude, longitude. Substitua.
+
+DEPOIS DE PUBLICAR (passos que trazem clientes)
+1. Google Business Profile (Perfil da Empresa no Google): reivindique/atualize a
+   ficha da loja e coloque o endereço do site. É o que mais traz gente para loja física.
+2. Google Search Console (search.google.com/search-console): cadastre o site e envie
+   o sitemap.xml. Assim o Google indexa mais rápido.
+3. Atualize o link do site no Instagram e no Linktree.

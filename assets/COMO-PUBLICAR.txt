@@ -1,0 +1,10 @@
+COMO PUBLICAR
+=============
+Estrutura (não renomeie nem separe):
+  index.html   style.css   script.js   imagens/   assets/
+
+1) Netlify (grátis): app.netlify.com/drop  -> arraste a PASTA inteira.
+2) Hospedagem própria (Hostinger/cPanel): envie TODO o conteúdo desta
+   pasta para dentro de public_html.
+
+Antes de publicar, confira o horário e as fotos na pasta imagens/.

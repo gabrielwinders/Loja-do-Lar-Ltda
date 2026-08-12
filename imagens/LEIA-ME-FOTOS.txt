@@ -1,0 +1,11 @@
+COMO TROCAR / ADICIONAR FOTOS
+=============================
+Coloque as fotos nesta pasta (imagens/) com estes nomes exatos:
+
+  fachada.jpg      -> fundo do topo + seção "Nossa história"
+  produto-1.jpg    -> galeria "Dá uma olhada" (foto 1)
+  produto-2.jpg    -> galeria (foto 2)
+  produto-3.jpg    -> galeria (foto 3)
+  logo-loja-do-lar.png -> logo (topo, rodapé e favicon)
+
+Use .jpg para fotos e mantenha os nomes. A imagem aparece sozinha no site.
